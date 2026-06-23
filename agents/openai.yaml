@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Lightweight Scripts"
+  short_description: "Tiny Codex-ready utility scripts"
+  default_prompt: "Use $codex-lightweight-scripts to run or extend a small utility script for a Codex workflow."
+
+policy:
+  allow_implicit_invocation: true
